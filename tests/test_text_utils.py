@@ -8,10 +8,10 @@ import text_utils
 
 
 def test_clean_name_whitespace():
-    assert text_utils.clean_name("  sara ali  ") == "Sara Ali"
-    assert text_utils.clean_name("sara   ali") == "Sara Ali"
+    assert text_utils.clean_name("  sara   ali  ") == "Sara Ali"
+    assert text_utils.clean_name("lama    ahmed") == "Lama Ahmed"
 
 
 def test_clean_name_capitalisation():
     assert text_utils.clean_name("FAISAL ALHARBI") == "Faisal Alharbi"
-    assert text_utils.clean_name("lama alqahtani") == "Lama Alqahtani"
+    assert text_utils.clean_name("lama") == "Lama"
